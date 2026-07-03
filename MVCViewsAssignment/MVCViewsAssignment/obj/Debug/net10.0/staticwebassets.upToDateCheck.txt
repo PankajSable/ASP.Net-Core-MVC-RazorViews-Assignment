@@ -1,0 +1,15 @@
+wwwroot\images\bg.png
+wwwroot\images\clear.png
+wwwroot\images\clouds.png
+wwwroot\images\drizzle.png
+wwwroot\images\humidity.png
+wwwroot\images\mist.png
+wwwroot\images\rain.png
+wwwroot\images\search.png
+wwwroot\images\smoke.png
+wwwroot\images\snow.png
+wwwroot\images\wind.png
+wwwroot\images\back.png
+wwwroot\style.css
+wwwroot\images\bg2.png
+C:\.netNotes\MVCViewsAssignment\MVCViewsAssignment\wwwroot\style.css
