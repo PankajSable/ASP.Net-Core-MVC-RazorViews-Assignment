@@ -1,5 +1,11 @@
 # ASP.Net-Core-MVC-RazorViews-Assignment
+
 ASP.Net-Core-MVC-RazorViews-Assignment - WeatherApp
+<img width="1913" height="905" alt="WeatherAppOne" src="https://github.com/user-attachments/assets/f9ad6180-f9b4-4ec5-bdb9-439f1f27d4b2" />
+<img width="1909" height="907" alt="WeatherAppAll" src="https://github.com/user-attachments/assets/e58dd752-7383-4ff6-a903-7dce15d5bb28" />
+
+
+
 # 🌦️ Weather Portal - ASP.NET Core Web Application
 
 A lightweight, responsive ASP.NET Core MVC application that displays real-time weather information for selected cities. The portal leverages **Attribute Routing**, **Strongly-Typed Views**, and **Conditional Razor Styles** to provide a seamless, modern user experience.
